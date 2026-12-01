@@ -21,7 +21,6 @@ Currently, I'm strengthening my skills in Data Structures and Algorithms, Backen
 - 💡 Passionate about learning new technologies and building real-world projects
 
 🎯 Career Objective
-
 To become a skilled Software Development Engineer (SDE) by developing scalable applications, designing reliable backend systems, solving challenging technical problems, and continuously improving my software engineering skills.
 
 ---
